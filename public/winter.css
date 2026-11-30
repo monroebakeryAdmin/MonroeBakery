@@ -1,0 +1,89 @@
+/* Shared winter and Christmas palette; loaded after each page's existing styles. */
+:root {
+  --winter-red: #a32940;
+  --winter-green: #173f35;
+  --winter-white: #ffffff;
+  --winter-border: #cbded8;
+}
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+body {
+  color: #243c35;
+  background: #f0f6f5;
+  opacity: 1;
+  animation: pageFadeIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards;
+}
+body .navbar { background-color: var(--winter-green) !important; }
+header.bg-light, .custom-header { background: #e2eeea !important; }
+header h1, section h2, .menu-card h3, #itemList h6 { color: var(--winter-red); }
+body .text-danger { color: var(--winter-red) !important; }
+body .bg-danger { background-color: var(--winter-red) !important; }
+section, .menu-section { background-color: var(--winter-white); border-color: var(--winter-border); }
+.menu-card { border-color: var(--winter-border); }
+a { color: #92253b; }
+a:hover { color: #651a2a; }
+.btn-danger, .btn-primary, .btn-success {
+  --bs-btn-bg: #a32940;
+  --bs-btn-border-color: #a32940;
+  --bs-btn-hover-bg: #7e2033;
+  --bs-btn-hover-border-color: #7e2033;
+  --bs-btn-active-bg: #651a2a;
+  --bs-btn-active-border-color: #651a2a;
+  background-color: var(--winter-red);
+  border-color: var(--winter-red);
+  color: #fff;
+}
+.btn-primary:hover, .btn-success:hover, .add-btn:hover { background-color: #7e2033; }
+.add-btn { background-color: var(--winter-red); }
+.item-row:hover, .cart-item { background-color: #eaf3ef; border-color: var(--winter-border); }
+.hero::before { background: linear-gradient(100deg, rgba(14, 48, 39, .92), rgba(22, 65, 55, .72)); }
+.hero h1 { font-size: clamp(2.3rem, 6vw, 4rem); }
+.hero { padding: clamp(70px, 10vw, 140px) 0; }
+.season-label {
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: #285c4b;
+}
+.hero .season-label { font-size: .85rem; color: #f4e0ad !important; }
+.holiday-callout {
+  background: linear-gradient(120deg, #e0eee8, #f8fbfa);
+  border: 1px solid #b7cfc4;
+  border-top: 5px solid var(--winter-red);
+}
+.holiday-callout a:not(.btn) { font-weight: 700; text-decoration: underline; }
+.season-card { background: #ffffff; border: 1px solid var(--winter-border); }
+.season-card h3, .holiday-callout h3 { font-family: 'Playfair Display', Georgia, serif; color: var(--winter-red); }
+a:focus-visible, button:focus-visible, .navbar-toggler:focus-visible {
+  outline: 3px solid #b58b36;
+  outline-offset: 4px;
+}
+/* Shared page entrance: header first, then content, matching Contact Us. */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: none; }
+}
+.fade-in-up { animation: fadeInUp 0.8s ease-out both; }
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.25s; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  [data-aos] { opacity: 1 !important; transform: none !important; }
+}
+
+/* Quiet snow accents keep the seasonal treatment light and readable. */
+header.bg-light, .custom-header, .menu-hero {
+  background-image: radial-gradient(circle at 12px 12px, #ffffffb3 2px, transparent 3px) !important;
+  background-size: 48px 48px !important;
+}
+.hero .container { position: relative; z-index: 1; }
+.holiday-callout { box-shadow: 0 8px 24px #173f3508; }

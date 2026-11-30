@@ -35,10 +35,10 @@ html {
   width: 48px;
   height: 48px;
   padding: 0;
-  border: 1px solid var(--fall-border, #e6c7a6);
+  border: 1px solid var(--winter-border, #cbded8);
   border-radius: 50%;
-  background: var(--fall-brown, #4b291c);
-  color: #fff8ed;
+  background: var(--winter-green, #173f35);
+  color: #ffffff;
   box-shadow: 0 3px 12px rgba(75, 41, 28, 0.25);
   cursor: pointer;
   transition: background-color 0.2s ease;
@@ -49,11 +49,11 @@ html {
 }
 
 .back-to-top:hover {
-  background: var(--fall-rust, #97421f);
+  background: var(--winter-red, #a32940);
 }
 
 .back-to-top:focus-visible {
-  outline: 3px solid #ce8b38;
+  outline: 3px solid #b58b36;
   outline-offset: 4px;
 }
 

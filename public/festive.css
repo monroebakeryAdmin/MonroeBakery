@@ -1,0 +1,101 @@
+/* Shared festive finish, after page styles so every tab stays in season. */
+:root {
+  --holiday-page: #f0f6f3;
+  --holiday-surface: #ffffff;
+  --holiday-header: radial-gradient(circle at 15% 22%, #f5e2ad60 0 2px, transparent 3px) 0 0 / 83px 93px,
+    radial-gradient(circle, #ffffff30 0 1px, transparent 2px) 23px 19px / 41px 53px,
+    radial-gradient(ellipse at top right, #427560, transparent 65%), linear-gradient(125deg, #10392d, #20533f);
+}
+body, body.preorder-page, body.menu-page {
+  background: var(--holiday-page);
+  color: #213f34;
+}
+body .navbar { background: linear-gradient(100deg, #10392d, #205a47) !important; border-bottom: 3px solid #d6b468; box-shadow: 0 4px 20px #123e3026; }
+.navbar-nav { gap: .25rem; }
+body .navbar-nav .nav-link { border-radius: 8px; padding: .6rem .8rem; transition: background .2s; }
+body .navbar-nav .nav-link:hover { background: #ffffff1a; }
+body .navbar-nav .nav-link.active { background: #a32940; color: white !important; text-decoration: none; box-shadow: inset 0 -2px #e0bc74; }
+body > header { position: relative; border-bottom: 5px solid #d6b468; }
+body > header::after { content: ''; display: block; position: absolute; inset: 0 0 auto; height: 9px; background: repeating-linear-gradient(115deg, #a32940 0 16px, #fff9eb 16px 30px, #205a47 30px 46px, #fff9eb 46px 60px); pointer-events: none; }
+body header.bg-light, body .custom-header, body .menu-hero { padding-top: 3rem !important; padding-bottom: 3rem !important;  }
+body > header.hero, body > header.bg-light, body > header.custom-header,
+body > header.menu-hero, body > header.order-hero, body > header.gallery-hero {
+  background: var(--holiday-header) !important;
+  color: #fff;
+  padding: 3.5rem 1rem; text-align: center;
+}
+body .order-hero h1, body .gallery-hero h1 { font-family: Georgia, serif; font-weight: 500; font-size: clamp(2.4rem, 5vw, 4.5rem); color: #fff; }
+body .order-hero .season-label { color: #f4d99c; font-size: .875rem; }
+/* Preserve the wide logo artwork instead of clipping it into an oval. */
+img[src="images/monroe-bakery-chef-emblem.png"] {
+  height: auto;
+  object-fit: contain;
+  align-self: center;
+  flex-shrink: 0;
+  max-width: 100%;
+}
+.order-hero-logo, .gallery-hero-logo {
+  width: clamp(200px, 24vw, 280px);
+  height: auto;
+  border: 3px solid #d6b468;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 10px 32px #061e2840;
+}
+body .holiday-callout { background: var(--holiday-surface); border: 1px solid #d6b468; border-top: 5px solid #a32940; box-shadow: 0 12px 30px #193f3410; }
+body .holiday-callout h3 { color: #a32940; }
+body .season-card { border-top: 4px solid #a32940; box-shadow: 0 10px 25px #173f3510; }
+body .btn-danger, body .add-btn, body #submitOrder { background: linear-gradient(135deg, #b6324a, #8e2035); border-color: #a32940; box-shadow: 0 5px 13px #a3294026; }
+body .btn-danger:hover, body .add-btn:hover, body #submitOrder:hover { background: #7e2033; }
+body .card, body .bakery-card { border-color: #c8dcd2; box-shadow: 0 8px 24px #173f3510; }
+body #site-footer { background: linear-gradient(110deg, #10392d, #205a47); border-top: 4px solid #d6b468; }
+.holiday-section-heading { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; margin-bottom: 1.75rem; }
+.holiday-section-heading h2 { text-align: left; margin: 0; font-family: Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); }
+.holiday-photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.holiday-photo { margin: 0; background: white; border: 1px solid #d6b468; border-radius: 18px; overflow: hidden; box-shadow: 0 10px 26px #173f3517; }
+.holiday-photo img { display: block; width: 100%; height: 300px; object-fit: contain; background: #edf3ef; }
+.holiday-photo figcaption { padding: 1.3rem; border-top: 4px solid #a32940; }
+.holiday-photo h3 { font: 1.5rem Georgia, serif; color: #173f35; }
+.holiday-photo p { margin: 0; color: #52685d; }
+.gallery-grid > div > img { background: white; padding: .5rem; border: 1px solid #c8dcd2; box-shadow: 0 8px 22px #173f3515; border-radius: 14px !important; }
+.gallery-grid > div { align-self: start; }
+.gallery-grid .gallery-img { cursor: default; }
+.holiday-order-highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.holiday-order-card { display: flex; align-items: center; gap: 1.25rem; padding: 1rem; background: #173f35; color: #fff; border-radius: 16px; border: 1px solid #d6b468; box-shadow: 0 8px 22px #173f351a; }
+.holiday-order-card:hover { background: #205a47; color: white; text-decoration: none; }
+.holiday-order-card img { width: 100px; height: 110px; object-fit: contain; background: white; border-radius: 10px; }
+.holiday-order-card strong { display: block; font: 1.65rem Georgia, serif; }
+.holiday-order-card small { display: block; color: #f4d99c; font-size: .9rem; margin-top: .5rem; }
+body .order-catalog, body .order-summary, body .order-details { border-color: #c8dcd2; box-shadow: 0 12px 28px #173f3510; }
+body .order-step-title, body .item-name, body .form-label, body .cart-item span, body #itemList h6 { color: #173f35; }
+body .order-hint, body .empty-state, body #orderHelp { color: #52685d !important; }
+body .item-row { background: #f6faf8; border-color: #d4e4dc; }
+body .item-row:hover { border-color: #649881; box-shadow: 0 6px 16px #173f3510; }
+body #cartPanel { background: #eaf3ee; border-color: #c8dcd2; }
+body .cart-item, body .variant-select, body .form-control, body .form-select, body #searchBar { border-color: #c8dcd2; background-color: white; color: #213f34; }
+body .form-control:focus, body .form-select:focus, body #searchBar:focus { border-color: #39745c; box-shadow: 0 0 0 .2rem #39745c26; }
+#categoryFilter { scroll-margin-top: 7rem; }
+@media (max-width: 767px) {
+  .holiday-photo-grid { grid-template-columns: 1fr; }
+  .holiday-photo img { height: auto; max-height: 420px; }
+  .holiday-section-heading { align-items: flex-start; flex-direction: column; }
+  .holiday-order-highlights { grid-template-columns: 1fr; }
+  body .order-hero, body .gallery-hero { padding: 2.5rem .5rem; }
+}
+@media (prefers-reduced-motion: reduce) { body *, body *::before, body *::after { transition: none !important; animation: none !important; } }
+
+/* One consistent surface palette across Home, News, Menu, Gallery and forms. */
+body main { background: transparent; }
+body main section, body.menu-page .menu-holiday,
+body .holiday-callout, body .season-card, body .contact-card,
+body .order-catalog, body .order-summary, body .order-details,
+body .card, body .bakery-card, body .location-box {
+  background: var(--holiday-surface);
+  border-color: #c8dcd2;
+}
+body.menu-page .bakery-menu { background: transparent; }
+body.menu-page .winter-menu-feature { background: #173f35; }
+body > header.hero::before { background: none; }
+body > header h1, body > header .menu-hero-copy { color: #fff; }
+body > header .season-label, body > header h1 em, body > header .menu-text-link { color: #f4d99c !important; }
+body > header .hero-pastries figcaption { color: #285c4b; }
