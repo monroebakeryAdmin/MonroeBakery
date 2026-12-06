@@ -1,0 +1,5 @@
+Mode: built-in image_gen, three individual edits.
+Inputs: donuts.png, cCannoli.png, rbread.png.
+Outputs: menu-donuts-white.png, menu-cannoli-white.png, menu-bread-white.png.
+
+Edit only the background of this bakery product photo to a uniform pure white (#FFFFFF) seamless studio background. Remove the off-white/gray texture and gradients from the background. Preserve the food exactly: same number, arrangement, shapes, colors, toppings, textures and framing. Preserve any paper liners or basket as part of the subject. Keep only a very subtle natural contact shadow directly beneath the subject. Do not add text or props. Square product photo.

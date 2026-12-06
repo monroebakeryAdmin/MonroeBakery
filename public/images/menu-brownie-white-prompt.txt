@@ -1,0 +1,3 @@
+Mode: built-in image_gen. Input: brownie.png. Output: menu-brownie-white.png.
+
+Edit only the background of this brownie product photo to a uniform pure white (#FFFFFF) seamless studio background matching clean bakery menu photography. Remove the off-white/gray texture and gradients from the background. Preserve the two brownies, their arrangement, shapes, chocolate frosting, visible nuts, colors, textures and framing. Keep only a very subtle natural contact shadow directly beneath the brownies. Do not add text, logos, plates or props. Square product photo.
